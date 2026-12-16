@@ -2,8 +2,8 @@
 
 A Gen Z-style color emoji font with signature hairstyles on every face, designed for [Mukto Keyboard](https://mukto.bd).
 
-- Version: 0.9.1 (beta)
-- Glyphs: 282 (138 emoji + 144 flags) and growing — updates are released regularly
+- Version: 0.9.2 (beta)
+- Glyphs: 406 (138 emoji + 268 flags) and growing — updates are released regularly
 - Format: color TTF (CBDT), works on Android
 
 ## Download
